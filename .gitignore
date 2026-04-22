@@ -1,0 +1,45 @@
+### Java ###
+*.class
+
+### Logs ###
+*.log
+logs/
+
+### Package files ###
+*.jar
+*.war
+*.ear
+
+### Maven ###
+/target/
+**/target/
+/.mvn/
+mvnw
+mvnw.cmd
+
+### IDEs ###
+.idea/
+*.iml
+.vscode/
+/.classpath
+/.project
+
+### Generated sources ###
+/generated-sources/
+/generated-test-sources/
+
+### OS ###
+.DS_Store
+
+### Spring Boot ###
+spring.log
+
+### Docker ###
+docker-compose.override.yml
+.env
+
+### Misc ###
+out/
+coverage/
+*.class
+*.log
